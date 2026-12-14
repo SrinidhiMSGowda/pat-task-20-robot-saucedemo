@@ -11,14 +11,22 @@ Test cases:
 
 Comment each keyword. Push the project to a **public** repo.
 
+## Project structure
+```
+.gitignore
+requirements.txt
+resources/keywords.robot
+resources/variables.robot
+tests/saucedemo.robot
+```
+
 ## Setup & run
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-robot -d results tests/
+robot -d results tests/            # results/report.html, results/log.html
 ```
 
-## Rules (from the task doc)
-- [ ] Comments on every keyword
-- [ ] Whole project pushed, repo set to **Public** (private = no marks)
-- [ ] Repo URL submitted on Zen
+## Notes
+- TC1-TC4 are the four test cases from the task; TC0 is an extra smoke check.
+- Make the GitHub repo **Public**.
